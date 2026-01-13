@@ -1,0 +1,23 @@
+├── id, setId
+├── name, setName
+│   ├── firstName, setFirstName
+│   └── lastName, setLastName
+├── email, setEmail
+├── birthDate, setBirthDate
+├── status, setStatus
+├── lastAccess, setLastAccess
+├── preferences, setPreferences
+│   ├── theme, setTheme
+│   ├── language, setLanguage
+│   ├── showTopBar, setShowTopBar
+│   ├── notifications, setNotifications
+│   │   ├── email, setEmail
+│   │   ├── push, setPush
+│   │   └── sms, setSms
+│   └── accessibility, setAccessibility
+│       ├── highContrast, setHighContrast
+│       └── fontScale, setFontScale
+└── admin, setAdmin
+    ├── isAdmin, setIsAdmin
+    ├── roles, setRoles
+    └── permissions, setPermissions

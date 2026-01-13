@@ -1,0 +1,23 @@
+├── id
+├── name
+│   ├── firstName
+│   └── lastName
+├── email
+├── birthDate
+├── status
+├── lastAccess
+├── preferences
+│   ├── theme
+│   ├── language
+│   ├── showTopBar
+│   ├── notifications
+│   │   ├── email
+│   │   ├── push
+│   │   └── sms
+│   └── accessibility
+│       ├── highContrast
+│       └── fontScale
+└── admin
+    ├── isAdmin
+    ├── roles
+    └── permissions

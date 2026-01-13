@@ -1,0 +1,35 @@
+{
+  "id": "usr_9f3a21c4",
+  "name": {
+    "firstName": "José",
+    "lastName": "Silva"
+  },
+  "email": "joao.silva@example.com",
+  "birthDate": "1992-08-17",
+  "status": "active",
+  "lastAccess": "2026-01-13T18:42:09Z",
+  "preferences": {
+    "theme": "dark",
+    "language": "pt-BR",
+    "showTopBar": true,
+    "notifications": {
+      "email": true,
+      "push": false,
+      "sms": false
+    },
+    "accessibility": {
+      "highContrast": false,
+      "fontScale": 1.0
+    }
+  },
+  "admin": {
+    "isAdmin": true,
+    "roles": ["admin", "editor"],
+    "permissions": [
+      "users.read",
+      "users.write",
+      "settings.read",
+      "settings.write"
+    ]
+  }
+}
